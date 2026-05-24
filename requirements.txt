@@ -1,0 +1,9 @@
+PyMuPDF>=1.24.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.7.0
+nltk>=3.8.0
+numpy>=1.24.0
+torch>=2.1.0
+transformers>=4.37.0
+accelerate>=0.26.0
+
